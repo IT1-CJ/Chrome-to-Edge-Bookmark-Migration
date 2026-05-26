@@ -5,15 +5,10 @@
 .DESCRIPTION
     Designed for RMM deployment during a Google Workspace → M365 migration.
 
-    What this script does:
-      1. Locates the Chrome bookmarks file for the current user
-      2. Saves a raw JSON copy to the Desktop (timestamped, for archival/recovery)
-      3. Generates a portable HTML export to the Desktop (importable by any browser)
-      4. Closes Microsoft Edge if it is running
-      5. Backs up any existing Edge bookmarks in-place
-      6. Copies Chrome bookmarks directly into Edge's profile
-
 .NOTES
+    Author  : Christopher Johnston
+    Company : IT1
+
     ─ Run in the context of the logged-in user (NOT as SYSTEM) so profile paths resolve correctly.
     ─ Edge is force-closed before import; the user should relaunch it manually afterward.
     ─ Existing Edge bookmarks are preserved as a .PreMigration_<timestamp> file alongside
